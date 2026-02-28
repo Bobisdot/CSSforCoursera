@@ -1,0 +1,62 @@
+/* 1. Body: қаріп түрі мен өлшемі */
+body {
+    font-family: 'Verdana', sans-serif;
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+    color: #222222;
+}
+
+/* 2. Header: фон түсі (WAVE контрасты үшін қою түс) */
+header {
+    background-color: #1a252f;
+    padding: 20px;
+    color: #ffffff;
+}
+
+/* 3. Nav: навигация бөлімінің фоны */
+nav {
+    background-color: #2c3e50;
+    padding: 10px;
+}
+
+/* 4. Main: негізгі бөлімнің фоны мен қаріп өлшемі */
+main {
+    background-color: #ffffff;
+    font-size: 20px;
+    padding: 40px;
+    min-height: 400px;
+}
+
+/* 5. Footer: төменгі бөлімнің фоны */
+footer {
+    background-color: #1a252f;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+/* 6. Li (List items): орналасуы мен ені (Талап бойынша) */
+li {
+    display: inline-block;
+    width: 150px;
+}
+
+/* 7. H1: туралау, қаріп және түс */
+h1 {
+    text-align: center;
+    font-family: 'Georgia', serif;
+    color: #ffffff;
+}
+
+/* 8. P (Paragraph): жол арақашықтығы */
+p {
+    line-height: 1.8;
+}
+
+/* Навигация сілтемелеріне қосымша стиль */
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
